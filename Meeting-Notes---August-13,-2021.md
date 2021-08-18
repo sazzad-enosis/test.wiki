@@ -1,4 +1,4 @@
-Attendee
+### Attendee
 ***
 * A.K.M. Sazzad Hossain
 * Asiful Haque Latif Nobel
@@ -12,25 +12,12 @@ Attendee
 * Md. Hasnat Jamil
 
 
-Moderator
-***
-Nazmul Md. Sahariar
-
-Agenda
-***
-
-News & Information
-***
-
-Discussion
-***
-
-Action Items
-***
+### Moderator
+    * Nazmul Md. Sahariar
 
 ### Status Report
 ***
-### Asiful Haque Latif Nobel
+#### Asiful Haque Latif Nobel
 |Issue #|Description|Action|Story Point|Status|Comment|
 |:-:|---|---|---|---|---|
 |#178749130|Tegna Flat File Updates - Deals|Bug Fix|2|Completed||
