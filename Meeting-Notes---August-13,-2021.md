@@ -65,5 +65,5 @@
 
 ### Next Meeting
 
-* *Location:* Meeting Room 1
+* *Date:* August 20, 2021
 * *Moderator:* Nazmul Md. Sahariar
